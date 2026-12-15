@@ -1,0 +1,1 @@
+{"description":"TWINLIGHT — the right picture is five minutes later, and lying about it. 60 scenes, 12 locales, 10 ways to lie, 420 differences.","license":"MIT","name":"twinlight","private":true,"scripts":{"dossier":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts","shots":"node shots.mjs","test":"node test.mjs"},"type":"module","version":"1.0.0"}
